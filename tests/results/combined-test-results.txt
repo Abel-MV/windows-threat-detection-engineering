@@ -1,0 +1,11 @@
+test_detection_cases (test_de001.TestDE001.test_detection_cases) ... ok
+test_fixture_count (test_de001.TestDE001.test_fixture_count) ... ok
+test_positive_and_negative_coverage (test_de001.TestDE001.test_positive_and_negative_coverage) ... ok
+test_detection_cases (test_de002.TestDE002.test_detection_cases) ... ok
+test_fixture_count (test_de002.TestDE002.test_fixture_count) ... ok
+test_positive_and_negative_coverage (test_de002.TestDE002.test_positive_and_negative_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.000s
+
+OK

@@ -1,0 +1,6 @@
+Python 3.14.10
+Docker version 28.5.2+dfsg4, build 9cc6dea35e9a963f281434761c656fba4ac43aed
+Docker Compose version 2.40.3-3
+single-node-wazuh.dashboard-1 | wazuh/wazuh-dashboard:4.14.11
+single-node-wazuh.manager-1 | wazuh/wazuh-manager:4.14.11
+single-node-wazuh.indexer-1 | wazuh/wazuh-indexer:4.14.11

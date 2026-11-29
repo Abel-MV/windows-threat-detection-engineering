@@ -1,0 +1,23 @@
+
+<group name="windows_threat_detection,process_creation,">
+
+  <rule id="100101" level="12">
+    <decoded_as>json</decoded_as>
+
+    <field name="EventCode" type="pcre2">^1$</field>
+
+    <field name="ParentImage" type="pcre2">(?i)\\w3wp\.exe$</field>
+
+    <field name="Image" type="pcre2">(?i)\\(powershell|pwsh|cmd)\.exe$</field>
+
+    <description>DE-001: Suspicious IIS worker process spawning a command interpreter</description>
+
+    <mitre>
+      <id>T1505.003</id>
+      <id>T1059</id>
+    </mitre>
+
+    <group>execution,web_shell,</group>
+  </rule>
+
+</group>

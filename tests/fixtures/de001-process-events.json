@@ -1,0 +1,51 @@
+
+[
+  {
+    "test_id": "T01",
+    "description": "IIS spawning Windows PowerShell",
+    "EventCode": 1,
+    "ParentImage": "C:\\Windows\\System32\\inetsrv\\w3wp.exe",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "expected_detection": true
+  },
+  {
+    "test_id": "T02",
+    "description": "IIS spawning Windows Command Prompt",
+    "EventCode": 1,
+    "ParentImage": "C:\\Windows\\System32\\inetsrv\\w3wp.exe",
+    "Image": "C:\\Windows\\System32\\cmd.exe",
+    "expected_detection": true
+  },
+  {
+    "test_id": "T03",
+    "description": "IIS spawning PowerShell Core",
+    "EventCode": 1,
+    "ParentImage": "C:\\Windows\\System32\\inetsrv\\w3wp.exe",
+    "Image": "C:\\Program Files\\PowerShell\\7\\pwsh.exe",
+    "expected_detection": true
+  },
+  {
+    "test_id": "T04",
+    "description": "Explorer spawning Windows PowerShell",
+    "EventCode": 1,
+    "ParentImage": "C:\\Windows\\explorer.exe",
+    "Image": "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+    "expected_detection": false
+  },
+  {
+    "test_id": "T05",
+    "description": "IIS spawning a non-command process",
+    "EventCode": 1,
+    "ParentImage": "C:\\Windows\\System32\\inetsrv\\w3wp.exe",
+    "Image": "C:\\Windows\\System32\\notepad.exe",
+    "expected_detection": false
+  },
+  {
+    "test_id": "T06",
+    "description": "Services spawning Windows Command Prompt",
+    "EventCode": 1,
+    "ParentImage": "C:\\Windows\\System32\\services.exe",
+    "Image": "C:\\Windows\\System32\\cmd.exe",
+    "expected_detection": false
+  }
+]

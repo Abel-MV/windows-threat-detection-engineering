@@ -1,0 +1,30 @@
+
+title: Suspicious IIS Worker Process Spawning Command Interpreters
+id: 68ef921b-6f6e-4c19-9274-358a80d0a682
+status: experimental
+description: Detects IIS worker processes spawning PowerShell or Windows command interpreters, which may indicate web shell activity or command execution.
+author: Windows Threat Detection Engineering
+date: 2026-11-29
+references:
+    - https://attack.mitre.org/techniques/T1505/003/
+    - https://attack.mitre.org/techniques/T1059/
+tags:
+    - attack.persistence
+    - attack.t1505.003
+    - attack.execution
+    - attack.t1059
+logsource:
+    category: process_creation
+    product: windows
+detection:
+    selection_parent:
+        ParentImage|endswith: '\w3wp.exe'
+    selection_child:
+        Image|endswith:
+            - '\powershell.exe'
+            - '\pwsh.exe'
+            - '\cmd.exe'
+    condition: selection_parent and selection_child
+falsepositives:
+    - Legitimate IIS applications or administrative scripts spawning command interpreters
+level: high

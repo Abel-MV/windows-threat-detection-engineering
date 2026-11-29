@@ -1,0 +1,45 @@
+
+[
+  {
+    "test_id": "T01",
+    "description": "Account added to local Administrators group",
+    "EventCode": 4732,
+    "TargetSid": "S-1-5-32-544",
+    "expected_detection": true
+  },
+  {
+    "test_id": "T02",
+    "description": "Account added to Remote Desktop Users group",
+    "EventCode": 4732,
+    "TargetSid": "S-1-5-32-555",
+    "expected_detection": true
+  },
+  {
+    "test_id": "T03",
+    "description": "Account added to standard Users group",
+    "EventCode": 4732,
+    "TargetSid": "S-1-5-32-545",
+    "expected_detection": false
+  },
+  {
+    "test_id": "T04",
+    "description": "Account creation without group membership change",
+    "EventCode": 4720,
+    "TargetSid": "S-1-5-32-544",
+    "expected_detection": false
+  },
+  {
+    "test_id": "T05",
+    "description": "Account added to a custom local security group",
+    "EventCode": 4732,
+    "TargetSid": "S-1-5-21-1000-2000-3000-1001",
+    "expected_detection": false
+  },
+  {
+    "test_id": "T06",
+    "description": "Account removed from local Administrators group",
+    "EventCode": 4733,
+    "TargetSid": "S-1-5-32-544",
+    "expected_detection": false
+  }
+]

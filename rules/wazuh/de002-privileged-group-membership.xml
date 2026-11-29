@@ -1,0 +1,19 @@
+<group name="windows_threat_detection,account_management,">
+
+  <rule id="100102" level="10">
+    <decoded_as>json</decoded_as>
+
+    <field name="win.system.eventID" type="pcre2">^4732$</field>
+
+    <field name="win.eventdata.targetSid" type="pcre2">^S-1-5-32-(544|555)$</field>
+
+    <description>DE-002: Account added to a sensitive local Windows security group</description>
+
+    <mitre>
+      <id>T1098</id>
+    </mitre>
+
+    <group>account_manipulation,privilege_escalation,</group>
+  </rule>
+
+</group>

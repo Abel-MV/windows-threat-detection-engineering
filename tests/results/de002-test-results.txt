@@ -1,0 +1,8 @@
+test_detection_cases (__main__.TestDE002.test_detection_cases) ... ok
+test_fixture_count (__main__.TestDE002.test_fixture_count) ... ok
+test_positive_and_negative_coverage (__main__.TestDE002.test_positive_and_negative_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

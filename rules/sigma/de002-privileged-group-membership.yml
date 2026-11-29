@@ -1,0 +1,28 @@
+
+title: Suspicious Local Privileged Group Membership Modification
+id: b7d35e20-6a84-4e2b-9f71-03a9e2d65c44
+status: experimental
+description: Detects accounts being added to sensitive local Windows security groups, which may indicate privilege escalation or persistence.
+author: Windows Threat Detection Engineering
+date: 2026-11-29
+references:
+    - https://attack.mitre.org/techniques/T1098/
+tags:
+    - attack.persistence
+    - attack.privilege-escalation
+    - attack.t1098
+logsource:
+    product: windows
+    service: security
+detection:
+    selection_event:
+        EventID: 4732
+    selection_groups:
+        TargetSid:
+            - 'S-1-5-32-544'
+            - 'S-1-5-32-555'
+    condition: selection_event and selection_groups
+falsepositives:
+    - Authorised administrative account provisioning
+    - Legitimate IT support and remote access configuration
+level: medium
