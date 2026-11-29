@@ -524,6 +524,12 @@ The project files have been preserved to support future deployment and testing.
 
 A complete reconstruction from a second clean installation has not yet been validated.
 
+### Installation Guide
+
+A detailed installation and reproduction guide is available for anyone interested in recreating the laboratory, deploying the detection rules and repeating the validation procedures.
+
+[Installation and Reproduction Guide](docs/installation-guide.md)
+
 ## Limitations
 
 - All Windows telemetry used in the project was synthetic.
